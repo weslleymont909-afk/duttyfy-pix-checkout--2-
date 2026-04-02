@@ -1,0 +1,5 @@
+{
+  "name": "Duttyfy PIX Checkout",
+  "description": "A seamless PIX payment integration using the Duttyfy gateway.",
+  "requestFramePermissions": []
+}
