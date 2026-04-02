@@ -286,7 +286,7 @@ export default function App() {
       {/* Header */}
       <header className="bg-white py-4 px-6 flex justify-between items-center shadow-sm sticky top-0 z-40">
         <div className="flex items-center">
-          <img src="/images/logoviva.png" alt="Viva Sorte" className="h-10" />
+          <img src="https://i.postimg.cc/8PZSWd6Z/logoviva-(1).png" alt="Viva Sorte" className="h-10" />
         </div>
         <button className="bg-viva-orange text-white px-4 py-1 rounded-full font-bold text-sm">HOJE</button>
       </header>
@@ -295,7 +295,7 @@ export default function App() {
       <div className="w-full max-w-4xl mx-auto mt-4 px-4">
         <div className="relative rounded-2xl overflow-hidden shadow-lg">
           <div className="absolute top-4 right-4 bg-viva-green-light/90 text-white text-[10px] px-2 py-1 rounded font-bold z-10">Site Oficial</div>
-          <img src="/images/banner.jpg" alt="Banner" className="w-full h-auto" />
+          <img src="https://i.postimg.cc/FsT4cbLq/banner.jpg" alt="Banner" className="w-full h-auto" />
         </div>
       </div>
 
@@ -362,7 +362,7 @@ export default function App() {
         <div className="space-y-4 mb-12">
           <div className="bg-gradient-to-b from-viva-orange to-viva-red p-6 rounded-2xl text-white shadow-lg">
             <div className="flex items-center gap-4 mb-4">
-              <img src="/images/logo-hospital.svg" alt="Hosp" className="w-12 h-12" />
+              <img src="https://i.postimg.cc/J4pLJ3kd/logo_hospital.jpg" alt="Hosp" className="w-12 h-12" />
               <h3 className="text-xl font-black">Instituição beneficiada</h3>
             </div>
             <p className="text-sm font-medium">O Hospital do Câncer de Londrina...</p>
@@ -370,7 +370,7 @@ export default function App() {
 
           <div className="bg-gradient-to-b from-[#0099ff] to-viva-blue p-6 rounded-2xl text-white shadow-lg">
             <div className="flex flex-col gap-4">
-              <img src="/images/viva-hosp.svg" alt="Viva" className="h-12 w-fit" />
+              <img src="https://i.postimg.cc/fT8NX792/viva_hosp.jpg" alt="Viva" className="h-12 w-fit" />
               <h3 className="text-xl font-black">Viva Privilégios</h3>
             </div>
             <p className="text-sm font-medium mt-4">Viva Privilégios, um programa que enriquece sua vida...</p>
@@ -381,7 +381,7 @@ export default function App() {
       {/* Footer (Image Style) */}
       <footer className="bg-white py-12 px-6 border-t border-gray-100">
         <div className="max-w-4xl mx-auto flex flex-col items-center">
-          <img src="/images/logoviva.png" alt="Logo" className="h-10 mb-8" />
+          <img src="https://i.postimg.cc/8PZSWd6Z/logoviva-(1).png" alt="Logo" className="h-10 mb-8" />
           <div className="flex gap-6 mb-8 text-viva-blue">
             <Instagram className="w-6 h-6" />
             <Facebook className="w-6 h-6" />
@@ -395,15 +395,15 @@ export default function App() {
           <div className="w-full space-y-8">
             <div className="flex flex-col items-start gap-2">
               <span className="text-[10px] font-bold text-gray-400">Títulos emitidos por:</span>
-              <img src="/images/viacap.png" alt="Viacap" className="h-8" />
+              <img src="https://i.postimg.cc/GhXCYPyq/viacap.png" alt="Viacap" className="h-8" />
             </div>
             <div className="flex flex-col items-start gap-2">
               <span className="text-[10px] font-bold text-gray-400">Promoção realizada por:</span>
-              <img src="/images/viva.png" alt="Viva" className="h-8" />
+              <img src="https://i.postimg.cc/Wb5vrmkS/viva.png" alt="Viva" className="h-8" />
             </div>
             <div className="flex flex-col items-start gap-2">
               <span className="text-[10px] font-bold text-gray-400">Desenvolvimento:</span>
-              <img src="/images/edjdigital.png" alt="EDJ" className="h-8" />
+              <img src="https://i.postimg.cc/NfdcT8H4/edjdigital.png" alt="EDJ" className="h-8" />
             </div>
           </div>
         </div>
@@ -427,7 +427,7 @@ export default function App() {
               {/* Steps Progress */}
               <div className="p-6 pb-0">
                 <div className="flex justify-center mb-6">
-              <img src="/images/logoviva.png" alt="Logo" className="h-8" />
+              <img src="https://i.postimg.cc/8PZSWd6Z/logoviva-(1).png" alt="Logo" className="h-8" />
                 </div>
                 <div className="flex justify-between relative mb-8">
                   <div className="absolute top-4 left-0 w-full h-0.5 bg-gray-100 -z-10"></div>
